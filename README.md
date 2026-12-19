@@ -6,3 +6,5 @@ Bu depo, bilgisayar mühendisliği derslerinde ve kendi çalışmalarımda yeni 
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+```markdown
+| 19.12.2026 | C++ while ve do-while döngüsü farkı | [cpp/do-while-dongusu.md](cpp/do-while-dongusu.md) |
